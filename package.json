@@ -1,0 +1,63 @@
+{
+  "name": "dsh-session-worktree",
+  "version": "1.0.0",
+  "description": "折叠浏览 Git 工作树，按分支新建会话或切换当前会话的工作目录。",
+  "type": "module",
+  "engines": {
+    "dsh": "0.4.0-rc.1 || 0.3.0-rc.5 || 0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "switch.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-context-menu"
+      ]
+    }
+  },
+  "author": "Yes-Maaan",
+  "license": "UNLICENSED",
+  "homepage": "https://github.com/Yes-Maaan/dsh-session-worktree#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yes-Maaan/dsh-session-worktree.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Yes-Maaan/dsh-session-worktree/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "git",
+    "worktree",
+    "session"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}

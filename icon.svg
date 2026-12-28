@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs><linearGradient id="swp-rail" x1="10" y1="7" x2="25" y2="29" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#377BCB"/><stop offset="1" stop-color="#13A69C"/>
+  </linearGradient></defs>
+  <g stroke="url(#swp-rail)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="9" r="3"/><circle cx="10" cy="27" r="3"/>
+    <path d="M10 12v12m0-2c2.5-8.5 12-.5 15-9m-5 1 5-4 4 5M19 26h10m-4-4 4 4-4 4"/>
+  </g>
+</svg>

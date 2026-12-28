@@ -1,0 +1,3 @@
+- insert:
+    - id: session-worktree-picker
+      name: 'dsh-session-worktree'

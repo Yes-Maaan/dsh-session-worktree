@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session worktree picker",
+    "description": "Select By Git worktree in the sidebar. Under Other worktrees, branches without visible sessions are folded by default. Click the plus beside a branch to register its checkout on first use and open a session there. Use Bind this worktree to repair an older unbound blank. The current conversation’s More menu switches its directory, leaving additional workspace folders, terminals and processes unchanged. The Git panel supplies local checkout metadata. Binding and switch commands are logged. Disabling retains registered workspaces and session directories."
+  }
+}
