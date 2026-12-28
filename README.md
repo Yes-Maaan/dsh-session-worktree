@@ -1,6 +1,6 @@
 # DSH Session Worktree · 会话工作树切换
 
-[![npm](https://img.shields.io/npm/v/dsh-session-worktree)](https://www.npmjs.com/package/dsh-session-worktree) [![GitHub Release](https://img.shields.io/github/v/release/Yes-Maaan/dsh-session-worktree)](https://github.com/Yes-Maaan/dsh-session-worktree/releases/latest) [![DSH plugin](https://img.shields.io/badge/DSH-community%20plugin-16796c)](https://github.com/topics/dsh-plugin)
+[![GitHub Release](https://img.shields.io/github/v/release/Yes-Maaan/dsh-session-worktree)](https://github.com/Yes-Maaan/dsh-session-worktree/releases/latest) [![DSH plugin](https://img.shields.io/badge/DSH-community%20plugin-16796c)](https://github.com/topics/dsh-plugin)
 
 在 DeepSeek Harness 左侧栏按 Git 工作树整理会话。从分支旁的 **⊕** 开始新对话，也可以让同一条对话带着上下文切到另一个已有工作树。
 
@@ -21,15 +21,7 @@
 
 这是第三方社区插件。需要本机 Git。**自动发现工作树依赖 [Git 面板](https://www.npmjs.com/package/@xbzbing/dsh-git-panel)**，请先安装并启用它，开启工作树检测。已安装 Git 面板的用户只需安装本插件。两者均需与当前 DSH 版本兼容。
 
-在 DSH 的「插件 → 添加插件」中依次输入包名，每次只填一个。
-
-```text
-@xbzbing/dsh-git-panel
-```
-
-```text
-dsh-session-worktree
-```
+请先从 [GitHub Release 下载 v1.0.0 安装包](https://github.com/Yes-Maaan/dsh-session-worktree/releases/download/v1.0.0/dsh-session-worktree-1.0.0.tgz)，在下载目录打开终端。npm 发布完成前请使用此安装包，避免误装同名包。不要与本地开发版重复安装。
 
 ### 桌面端命令行
 
@@ -37,17 +29,17 @@ dsh-session-worktree
 
 ```sh
 dsh plugin --profile desktop add @xbzbing/dsh-git-panel
-dsh plugin --profile desktop add dsh-session-worktree
+dsh plugin --profile desktop add ./dsh-session-worktree-1.0.0.tgz
 ```
 
 ### Web 端命令行
 
 ```sh
 dsh plugin --profile web add @xbzbing/dsh-git-panel
-dsh plugin --profile web add dsh-session-worktree
+dsh plugin --profile web add ./dsh-session-worktree-1.0.0.tgz
 ```
 
-也可在 [GitHub Releases](https://github.com/Yes-Maaan/dsh-session-worktree/releases/latest) 下载 `.tgz`，在下载目录执行 `dsh plugin --profile desktop add ./dsh-session-worktree-1.0.0.tgz`。同一配置中请仅启用一个副本，避免与本地开发版重复注册。
+可在 [发布页](https://github.com/Yes-Maaan/dsh-session-worktree/releases/tag/v1.0.0) 核对安装包的 SHA-256。
 
 ## 使用
 
